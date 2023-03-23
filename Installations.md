@@ -7,7 +7,6 @@
 npm install
 o 
 yan install
-´´´ 
+```
 
-3. Execute ´´´npm start´´´
-
+3. Execute ```npm start```
